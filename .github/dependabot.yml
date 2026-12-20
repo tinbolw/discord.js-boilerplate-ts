@@ -11,7 +11,11 @@ updates:
         update-types:
           - "minor"
           - "patch"
+    assignees:
+      - "tinbolw"
   - package-ecosystem: "github-actions"
     directory: "/"
     schedule:
       interval: "daily"
+    assignees:
+      - "tinbolw"
